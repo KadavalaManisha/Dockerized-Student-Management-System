@@ -32,6 +32,22 @@ This project demonstrates how to deploy a web application and database together 
 
 
 
+\## Application Screenshot
+
+
+
+!\[Student Management System](screenshots/student-management.webp)
+
+
+
+The application allows users to add student records and view
+
+the stored records retrieved from the MySQL database.
+
+
+
+
+
 \## Tech Stack
 
 
